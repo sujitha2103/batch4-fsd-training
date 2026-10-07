@@ -1,0 +1,43 @@
+
+body {
+  font-family: Arial;
+  background: lightblue;
+  text-align: center;
+}
+
+.app {
+  width: 400px;
+  margin: 50px auto;
+}
+
+input {
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.icon {
+  font-size: 50px;
+}
+
+.temp {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+}
